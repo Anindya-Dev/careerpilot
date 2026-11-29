@@ -40,3 +40,6 @@ Thumbs.db
 # Confidential build manuals (do not commit)
 *_Manual.pdf
 *_manual*.pdf
+
+# College project reports (local only)
+reports/
