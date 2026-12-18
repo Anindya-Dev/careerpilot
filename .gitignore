@@ -41,6 +41,7 @@ Thumbs.db
 *_Manual.pdf
 *_manual*.pdf
 
-# College project reports (local only)
+# College project reports & presentations (local only)
 reports/
 Report/
+ppt/
